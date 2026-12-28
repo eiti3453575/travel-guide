@@ -1,16 +1,40 @@
-# React + Vite
+# Travel Guide
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A React app for browsing travel sites: a searchable list, a details page for each site, and a random site picker. The interface is in Hebrew.
 
-Currently, two official plugins are available:
+## Tech stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+React 19, React Router, Material UI, Vite.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Site list loaded from a REST API
+- Search by name, stored in the URL so results can be shared
+- Details page for each site
+- Random site button
+- Loading, error, empty and "not found" states
+- Requests are cancelled when leaving a page
 
-## Expanding the Oxlint configuration
+## Getting started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```bash
+git clone https://github.com/eiti3453575/travel-guide.git
+cd travel-guide
+npm install
+npm run dev
+```
+
+The data comes from an external API provided for the course.
+
+## Project structure
+
+```
+src/
+  api/      API requests
+  layout/   shared page layout and navigation
+  pages/    home, site list, site details, not found
+```
+
+## Authors
+
+Built as a joint study project by Eiti Lustig and Mimi Goldberg.
